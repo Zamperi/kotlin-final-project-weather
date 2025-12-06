@@ -1,0 +1,36 @@
+<resources>
+
+    <!-- App -->
+    <string name="app_name">Weather</string>
+
+    <!-- Top bars -->
+    <string name="main_title">Weather</string>
+    <string name="info_title">Info</string>
+    <string name="back_button">Back</string>
+    <string name="info_button">Info</string>
+
+    <!-- Main screen -->
+    <string name="label_city">City</string>
+    <string name="button_search">Search weather</string>
+    <string name="loading_weather">Loading weather...</string>
+    <string name="next_hours">Next hours</string>
+
+    <!-- Error messages -->
+    <string name="error_empty_city">Please enter a city name.</string>
+    <string name="error_city_not_found">City not found.</string>
+    <string name="error_generic">Failed to load weather data.</string>
+
+    <!-- Info screen text -->
+    <string name="info_description_1">
+        Weather app shows current conditions and short-term forecast for a city using Open-Meteo API.
+    </string>
+
+    <string name="info_description_2">
+        This app is built with Kotlin, Jetpack Compose and MVVM architecture.
+    </string>
+
+    <string name="info_data_source">
+        Weather data: https://open-meteo.com/
+    </string>
+
+</resources>
